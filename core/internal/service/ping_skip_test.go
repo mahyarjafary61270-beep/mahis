@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/serverlist"
 )
 
 func pingCountry(code string) serverlist.Country {

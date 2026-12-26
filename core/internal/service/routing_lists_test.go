@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/routing"
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
 )
 
 // writeTestGeoSite writes a geosite.dat holding only the given tags (the

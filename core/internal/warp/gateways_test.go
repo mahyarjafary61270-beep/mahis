@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
 )
 
 // fakeGateways answers handshakes as the gateways in delays do, after

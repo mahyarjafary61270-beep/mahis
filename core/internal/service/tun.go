@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // The desktop TUN mode (system_proxy.mode "tun"): the TUN service

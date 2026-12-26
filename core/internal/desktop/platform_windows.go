@@ -10,7 +10,7 @@ import (
 	"strings"
 	"unsafe"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
 
 	"golang.org/x/sys/windows"
 )

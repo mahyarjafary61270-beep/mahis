@@ -9,7 +9,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/appimage"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/appimage"
 )
 
 // On Linux the app is the release's tar.gz, or its AppImage when it runs

@@ -13,7 +13,7 @@ import (
 
 	"golang.org/x/sys/unix"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // On macOS the app is its bundle (Phoenix VPN.app), in the release's

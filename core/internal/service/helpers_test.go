@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
-	"github.com/mehyar/phoenix-vpn/core/internal/netcheck"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netcheck"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
 )
 
 // All values in this file are local fixtures; the control plane transport

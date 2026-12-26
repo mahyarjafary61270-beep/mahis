@@ -6,11 +6,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/warp"
 )
 
 // The way to Mozilla is watched while a session runs on it. A WARP tunnel

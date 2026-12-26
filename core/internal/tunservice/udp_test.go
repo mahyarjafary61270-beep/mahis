@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/tun"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // testUDPPorts is the shape of the core's list, without QUIC.

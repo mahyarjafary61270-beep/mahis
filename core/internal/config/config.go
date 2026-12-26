@@ -21,11 +21,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/guardian"
-	"github.com/mehyar/phoenix-vpn/core/internal/hellosplit"
-	"github.com/mehyar/phoenix-vpn/core/internal/resolver"
-	"github.com/mehyar/phoenix-vpn/core/internal/routing"
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/hellosplit"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
 )
 
 // CurrentVersion is the config schema version written by this build.

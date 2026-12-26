@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
 )
 
 // DefaultEndpoint is the production Guardian endpoint, matching Firefox's

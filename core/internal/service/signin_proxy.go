@@ -4,9 +4,9 @@ import (
 	"net/http"
 	"sync"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/signinproxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/signinproxy"
 )
 
 // signInProxy holds the browser sign-in's proxy (package signinproxy):

@@ -28,9 +28,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netstate"
 )
 
 // binary is the engine's path set by SetBinary; empty looks beside the

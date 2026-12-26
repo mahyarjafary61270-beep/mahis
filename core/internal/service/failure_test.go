@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/netcheck"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netcheck"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/resolver"
 )
 
 // A failure that may be the device's own is checked against the internet:

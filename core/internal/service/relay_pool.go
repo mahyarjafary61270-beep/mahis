@@ -13,7 +13,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
 )
 
 // Relay kinds. A kind says how to talk to an endpoint, not who runs it.

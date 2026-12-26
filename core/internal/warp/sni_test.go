@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
 )
 
 // A way that lists several names is one to choose for; one with a single

@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // InstallForUser installs the service for the user running this process

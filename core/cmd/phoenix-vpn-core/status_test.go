@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/accounts"
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
 )
 
 func TestStatusLines(t *testing.T) {

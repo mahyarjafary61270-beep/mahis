@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/serverlist"
 )
 
 func pingTestCountries() []serverlist.Country {

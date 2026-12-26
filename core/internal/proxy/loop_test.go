@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
 )
 
 // One own address coming back is chance; two different ones within the

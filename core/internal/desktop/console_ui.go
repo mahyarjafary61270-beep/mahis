@@ -17,11 +17,11 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
-	"github.com/mehyar/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/version"
 
 	"golang.org/x/term"
 )

@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
 )
 
 // The log folder holds one file per local day, phoenix-vpn-YYYY-MM-DD.log,

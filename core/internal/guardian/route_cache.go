@@ -9,10 +9,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/netstate"
-	"github.com/mehyar/phoenix-vpn/core/internal/resolver"
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
 )
 
 const tokenRouteTTL = 30 * time.Minute

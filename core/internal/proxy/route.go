@@ -11,10 +11,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/resolver"
-	"github.com/mehyar/phoenix-vpn/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/routing"
 )
 
 // ErrBlockedByRule is a connection refused by a routing rule.

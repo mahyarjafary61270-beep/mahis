@@ -9,7 +9,7 @@ import (
 	"runtime"
 	"syscall"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
 )
 
 func enableTerminalColors() bool {

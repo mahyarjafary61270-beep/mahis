@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
 )
 
 // This opt-in smoke test sends only local worker health requests. It never

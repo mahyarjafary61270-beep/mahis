@@ -177,15 +177,16 @@ String locationName(AppLocalizations l, String code, String name) =>
     ? l.recommendedLocation
     : countryName(l, code, name);
 
-/// The phone home's colors: a deep ember night and the state's light.
+/// The phone home's colors: Phoenix VPN's night — a deep navy-black sky
+/// with the state's fire light over it.
 abstract final class Midnight {
-  static const top = Color(0xFF241224);
-  static const bottom = Color(0xFF0C0A12);
+  static const top = Color(0xFF191233);
+  static const bottom = Color(0xFF0A0912);
   static const connected = Color(0xFF2DD4A7);
   static const busy = Color(0xFFFFB547);
   static const error = Color(0xFFFF5C7A);
   static const idle = Color(0xFFFF7A3D);
-  static const muted = Color(0xFFB3A8B8);
+  static const muted = Color(0xFFAFA8C4);
 }
 
 /// A dark theme for the phone's home and its navigation bar, with the
@@ -202,6 +203,7 @@ ThemeData midnightTheme(ThemeData base) {
         onSurfaceVariant: Midnight.muted,
         secondaryContainer: Colors.white.withValues(alpha: 0.10),
         onSecondaryContainer: Colors.white,
+        primary: Midnight.idle,
       );
   return ThemeData(
     colorScheme: scheme,

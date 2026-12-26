@@ -17,8 +17,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
 )
 
 const (

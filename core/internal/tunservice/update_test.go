@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/signing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/signing"
 )
 
 // signedFile writes an executable and its signature by priv.

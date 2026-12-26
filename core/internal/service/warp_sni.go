@@ -10,9 +10,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
-	"github.com/mehyar/phoenix-vpn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/update"
 )
 
 // maxWarpSNI bounds the server names taken from the manifest.

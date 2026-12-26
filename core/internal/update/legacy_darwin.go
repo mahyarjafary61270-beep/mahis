@@ -4,7 +4,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // The macOS tar.gz's bundle holds links under the old names in

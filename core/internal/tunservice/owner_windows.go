@@ -6,7 +6,7 @@ import (
 
 	"github.com/sagernet/sing/common/winiphlpapi"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // ownerPath is the executable of the program whose socket has source as

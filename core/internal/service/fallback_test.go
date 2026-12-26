@@ -3,8 +3,8 @@ package service
 import (
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/serverlist"
 )
 
 func oneServerCountry(code, host string) serverlist.Country {

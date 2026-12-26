@@ -14,16 +14,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/appimage"
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/portowner"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
-	"github.com/mehyar/phoenix-vpn/core/internal/version"
-	"github.com/mehyar/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/appimage"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/portowner"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/version"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/warp"
 )
 
 // The TUN mode in the app's core process. While the daemon wants a TUN

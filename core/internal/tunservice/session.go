@@ -10,11 +10,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/tun"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunstack"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunstack"
 )
 
 // session is one core's TUN: the adapter, then its routes and stack and

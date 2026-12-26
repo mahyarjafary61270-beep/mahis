@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
-	"github.com/mehyar/phoenix-vpn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/guardian"
 )
 
 // rebuildController has one session that fails with openErr and a factory

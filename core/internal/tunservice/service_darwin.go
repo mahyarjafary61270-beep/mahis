@@ -11,7 +11,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // InstallDir is the installed service's folder.

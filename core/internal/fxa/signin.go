@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // ErrnoRequestBlocked is FxA's "request blocked" errno: the sign-in looks

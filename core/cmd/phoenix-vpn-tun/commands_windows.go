@@ -4,7 +4,7 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tunservice"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunservice"
 )
 
 // runPlatform runs the commands an update and an uninstall from inside the

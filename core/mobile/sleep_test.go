@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
 )
 
 // The phone's proxy never sleeps: the setting is turned off on start,

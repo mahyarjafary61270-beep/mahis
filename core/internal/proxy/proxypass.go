@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
-	"github.com/mehyar/phoenix-vpn/core/internal/guardian"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 const (

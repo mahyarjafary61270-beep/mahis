@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
 )
 
 const gib = int64(1) << 30

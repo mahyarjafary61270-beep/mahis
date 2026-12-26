@@ -9,11 +9,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
-	"github.com/mehyar/phoenix-vpn/core/internal/guardian"
-	"github.com/mehyar/phoenix-vpn/core/internal/netstate"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
-	"github.com/mehyar/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/warp"
 )
 
 // A direct connection that tries a network that needed WARP gets no head

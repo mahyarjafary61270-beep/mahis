@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/signing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/signing"
 )
 
 // Updates of the service must be signed with the key built into it

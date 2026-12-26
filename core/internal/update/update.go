@@ -62,9 +62,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/signing"
-	"github.com/mehyar/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/signing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/version"
 )
 
 // The states of Status.
@@ -126,7 +126,7 @@ func AppDir(exe string) string {
 
 // releasesURL is where GitHub serves a release's files:
 // <releasesURL>v<version>/<file>.
-const releasesURL = "https://github.com/mehyar/phoenix-vpn/releases/download/"
+const releasesURL = "https://github.com/mahyarjafary61270-beep/mahis/releases/download/"
 
 // ServerEnv names a release server to use instead of GitHub, for trying
 // updates with a local test release: it serves

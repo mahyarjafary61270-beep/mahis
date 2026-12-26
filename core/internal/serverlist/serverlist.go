@@ -12,8 +12,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
 )
 
 const remoteSettingsURL = "https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/vpn-serverlist/records"

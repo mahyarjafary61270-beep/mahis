@@ -38,7 +38,7 @@ ThemeData _theme(Brightness brightness, Locale locale) {
     colorScheme: scheme,
     fontFamily: font,
     scaffoldBackgroundColor: dark
-        ? const Color(0xFF0B0E17)
+        ? const Color(0xFF0D0B16)
         : const Color(0xFFF6F4F0),
     cardTheme: CardThemeData(
       elevation: 0,
@@ -55,7 +55,7 @@ ThemeData _theme(Brightness brightness, Locale locale) {
   );
   return theme.copyWith(
     navigationRailTheme: NavigationRailThemeData(
-      backgroundColor: dark ? const Color(0xFF0E111C) : const Color(0xFFEFEBE7),
+      backgroundColor: dark ? const Color(0xFF110D1E) : const Color(0xFFEFEBE7),
       // NavigationRail replaces DefaultTextStyle, so retain the resolved
       // platform font instead of letting a null family choose a fallback.
       selectedLabelTextStyle: theme.textTheme.labelLarge!.copyWith(

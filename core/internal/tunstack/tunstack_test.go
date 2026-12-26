@@ -27,7 +27,7 @@ import (
 	"github.com/sagernet/sing/common/control"
 	"golang.org/x/net/dns/dnsmessage"
 
-	faketun "github.com/mehyar/phoenix-vpn/core/internal/tun"
+	faketun "github.com/mahyarjafary61270-beep/mahis/core/internal/tun"
 )
 
 // The tests put a second TCP/IP stack, standing in for the computer and its

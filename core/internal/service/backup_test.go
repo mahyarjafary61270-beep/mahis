@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
 )
 
 // All credentials in this file are local fixtures.

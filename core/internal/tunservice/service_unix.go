@@ -16,10 +16,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunstack"
-	"github.com/mehyar/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunstack"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/version"
 )
 
 // The installed service lives in a folder only root may write to

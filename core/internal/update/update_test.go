@@ -20,7 +20,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/signing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/signing"
 )
 
 // The tests make the Windows zip on every system; untar_test.go tries the

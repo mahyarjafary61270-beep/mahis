@@ -18,8 +18,8 @@ import (
 
 	"golang.org/x/net/http2"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
-	"github.com/mehyar/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/resolver"
 )
 
 // testAddresses is a profile with other addresses of the servers, from the

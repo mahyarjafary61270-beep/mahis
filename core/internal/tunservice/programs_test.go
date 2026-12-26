@@ -14,8 +14,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tun"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // appSource is an app's connection on the adapter, as the stack sees it.

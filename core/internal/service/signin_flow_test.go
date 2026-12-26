@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
 )
 
 // A browser sign-in is refused before anything runs when the email or the

@@ -6,7 +6,7 @@ import (
 	"os"
 	"os/exec"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // InstallDir is the installed service's folder.
@@ -19,7 +19,7 @@ const unitName = tunapi.ServiceName + ".service"
 // good (stopForGood).
 const unit = `[Unit]
 Description=Phoenix VPN TUN
-Documentation=https://github.com/mehyar/phoenix-vpn
+Documentation=https://github.com/mahyarjafary61270-beep/mahis
 After=network.target
 
 [Service]

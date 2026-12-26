@@ -4,8 +4,8 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // Auto-connect: the desktop app, started with the computer and set to

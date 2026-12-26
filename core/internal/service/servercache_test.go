@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/serverlist"
 )
 
 // The server list is saved when it is fetched, shown at once on the next

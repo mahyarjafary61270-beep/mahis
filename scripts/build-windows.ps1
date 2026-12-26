@@ -70,8 +70,8 @@ try {
     $env:APP_VERSION = $version
     go generate ./cmd/phoenix-vpn-core
     if ($LASTEXITCODE -ne 0) { throw 'go generate failed' }
-    $ldflags = "-s -w -X github.com/mehyar/phoenix-vpn/core/internal/version.Current=$version"
-    if ($public) { $ldflags += " -X github.com/mehyar/phoenix-vpn/core/internal/signing.Key=$public" }
+    $ldflags = "-s -w -X github.com/mahyarjafary61270-beep/mahis/core/internal/version.Current=$version"
+    if ($public) { $ldflags += " -X github.com/mahyarjafary61270-beep/mahis/core/internal/signing.Key=$public" }
     # Optional local build settings (scripts\build-local.ps1), for a machine
     # that is set up to add its own. Without that file the ordinary client is
     # built, which is what this repository's sources make on their own.
@@ -88,6 +88,18 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'go build failed' }
     & "$PSScriptRoot\build-windows-tun.ps1" -Version $version -Out "$out\core" -PublicKey $public
 } finally { Pop-Location }
+
+# The WARP engine (Aether, third_party\aether\windows-x64\aether.exe; the
+# folder is not in the repository) ships beside the core, which finds it
+# there. Without it the build still succeeds and WARP is simply not offered
+# in that copy.
+$warpEngine = "$root\third_party\aether\windows-x64\aether.exe"
+if (Test-Path $warpEngine) {
+    Copy-Item $warpEngine "$out\core\aether.exe"
+    Write-Host "WARP engine copied: aether.exe"
+} else {
+    Write-Warning "No WARP engine at third_party\aether\windows-x64\aether.exe; this build ships without WARP"
+}
 
 # A clean copy named as the user sees it, for the zip and the installer.
 $stage = "$root\dist\.stage-$version"

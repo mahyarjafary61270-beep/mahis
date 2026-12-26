@@ -9,11 +9,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/accounts"
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
-	"github.com/mehyar/phoenix-vpn/core/internal/guardian"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netstate"
 )
 
 const (

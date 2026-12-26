@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
 )
 
 // The settings made by hand narrow the ways and reach the engine's

@@ -5,8 +5,8 @@
 <h1 align="center">🔥 Phoenix VPN</h1>
 
 <p align="center">
-  <a href="https://github.com/mehyar/phoenix-vpn/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/mehyar/phoenix-vpn/build.yml?branch=main&label=Build&logo=github&logoColor=white" alt="Build"></a>
-  <a href="https://github.com/mehyar/phoenix-vpn/releases/latest"><img src="https://img.shields.io/github/v/release/mehyar/phoenix-vpn?label=Version&logo=github&logoColor=white&color=e8590c" alt="Version"></a>
+  <a href="https://github.com/mahyarjafary61270-beep/mahis/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/mahyarjafary61270-beep/mahis/build.yml?branch=main&label=Build&logo=github&logoColor=white" alt="Build"></a>
+  <a href="https://github.com/mahyarjafary61270-beep/mahis/releases/latest"><img src="https://img.shields.io/github/v/release/mahyarjafary61270-beep/mahis?label=Version&logo=github&logoColor=white&color=e8590c" alt="Version"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4?logo=windows11&logoColor=white" alt="Windows x64">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-8250df" alt="GPL-3.0"></a>
   <img src="https://img.shields.io/badge/Made%20by-Mehyar-e8590c?logo=apacheSpark&logoColor=white" alt="Made by Mehyar">
@@ -40,12 +40,12 @@
 <tr><th>نوع</th><th>دانلود</th></tr>
 </thead>
 <tbody>
-<tr><td>نصب‌کننده</td><td><a href="https://github.com/mehyar/phoenix-vpn/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe"><img src="https://img.shields.io/badge/Setup-x64-0550ae?logo=windows&logoColor=white" alt="Setup x64"></a></td></tr>
-<tr><td>پرتابل</td><td><a href="https://github.com/mehyar/phoenix-vpn/releases/latest/download/Phoenix-VPN-Windows-x64.zip"><img src="https://img.shields.io/badge/Portable-x64-0969da" alt="Portable x64"></a></td></tr>
+<tr><td>نصب‌کننده</td><td><a href="https://github.com/mahyarjafary61270-beep/mahis/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe"><img src="https://img.shields.io/badge/Setup-x64-0550ae?logo=windows&logoColor=white" alt="Setup x64"></a></td></tr>
+<tr><td>پرتابل</td><td><a href="https://github.com/mahyarjafary61270-beep/mahis/releases/latest/download/Phoenix-VPN-Windows-x64.zip"><img src="https://img.shields.io/badge/Portable-x64-0969da" alt="Portable x64"></a></td></tr>
 </tbody>
 </table>
 
-همه‌ی نسخه‌ها در صفحه‌ی [Releases](https://github.com/mehyar/phoenix-vpn/releases) هستند. با هر تگ جدید (`v1.0.1` مثلاً)، GitHub Actions خودش فایل‌ها را می‌سازد و منتشر می‌کند.
+همه‌ی نسخه‌ها در صفحه‌ی [Releases](https://github.com/mahyarjafary61270-beep/mahis/releases) هستند. با هر تگ جدید (`v1.0.1` مثلاً)، GitHub Actions خودش فایل‌ها را می‌سازد و منتشر می‌کند.
 
 ### نصب
 
@@ -74,7 +74,7 @@
 Requirements on Windows: [Flutter](https://docs.flutter.dev/get-started/install/windows) (stable), [Go](https://go.dev), and [Inno Setup 6](https://jrsoftware.org/isinfo.php).
 
 ```powershell
-git clone https://github.com/mehyar/phoenix-vpn.git
+git clone https://github.com/mahyarjafary61270-beep/mahis.git
 cd phoenix-vpn
 ./scripts/build-windows.ps1
 # output: dist\Phoenix-VPN-<version>\ + portable zip + installer

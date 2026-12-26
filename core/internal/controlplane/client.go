@@ -19,9 +19,9 @@ import (
 	utls "github.com/refraction-networking/utls"
 	"golang.org/x/net/http2"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/firefoxtls"
-	"github.com/mehyar/phoenix-vpn/core/internal/hellosplit"
-	"github.com/mehyar/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/firefoxtls"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/hellosplit"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/resolver"
 )
 
 const (

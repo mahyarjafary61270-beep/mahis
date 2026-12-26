@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/routing"
 )
 
 // countingOpener answers every tunnel with one end of a pipe.

@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/accounts"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
 )
 
 // Sleep: an engine without a controller listens on proxy.listen but holds

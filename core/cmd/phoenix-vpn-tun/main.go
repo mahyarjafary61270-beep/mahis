@@ -27,7 +27,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/version"
 )
 
 // Exit statuses.

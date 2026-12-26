@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
 )
 
 // settingsSummary is the one log line that says how the connection is set

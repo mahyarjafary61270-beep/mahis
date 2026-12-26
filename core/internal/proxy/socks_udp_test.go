@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/routing"
-	"github.com/mehyar/phoenix-vpn/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tun"
 )
 
 // fakeUDPTunnel echoes its packets, with its target in front.

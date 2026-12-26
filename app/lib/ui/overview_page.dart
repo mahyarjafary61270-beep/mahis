@@ -1,6 +1,7 @@
 import 'dart:io';
 import 'dart:async';
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
@@ -1079,7 +1080,7 @@ class _HomePalette {
     error: Midnight.error,
     second: Color(0xFFFF4D6D),
     third: Color(0xFFFF9E5E),
-    discOff: [Color(0xFF3A2434), Color(0xFF1E1424)],
+    discOff: [Color(0xFF2C1E52), Color(0xFF130D24)],
     discOffEdge: Color(0x2EFFFFFF),
   );
 
@@ -1893,20 +1894,8 @@ class _HomeCard extends StatelessWidget {
   final bool compact;
 
   @override
-  Widget build(BuildContext context) => DecoratedBox(
-    decoration: BoxDecoration(
-      borderRadius: BorderRadius.circular(22),
-      boxShadow: palette.dark
-          ? null
-          : [
-              BoxShadow(
-                color: const Color(0xFF2A3375).withValues(alpha: 0.08),
-                blurRadius: 24,
-                offset: const Offset(0, 8),
-              ),
-            ],
-    ),
-    child: Material(
+  Widget build(BuildContext context) {
+    final card = Material(
       color: palette.card,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(22),
@@ -1922,8 +1911,39 @@ class _HomeCard extends StatelessWidget {
           child: child,
         ),
       ),
-    ),
-  );
+    );
+    // The night's frosted glass: the card blurs what is behind it (the
+    // background's soft lights) instead of just dimming it.
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(22),
+        boxShadow: palette.dark
+            ? [
+                BoxShadow(
+                  color: Colors.black.withValues(alpha: 0.35),
+                  blurRadius: 24,
+                  offset: const Offset(0, 10),
+                ),
+              ]
+            : [
+                BoxShadow(
+                  color: const Color(0xFF2A3375).withValues(alpha: 0.08),
+                  blurRadius: 24,
+                  offset: const Offset(0, 8),
+                ),
+              ],
+      ),
+      child: palette.dark
+          ? ClipRRect(
+              borderRadius: BorderRadius.circular(22),
+              child: BackdropFilter(
+                filter: ui.ImageFilter.blur(sigmaX: 18, sigmaY: 18),
+                child: card,
+              ),
+            )
+          : card,
+    );
+  }
 }
 
 /// The real delay under the state; a tap tests again.

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
 )
 
 // The saved scan is answered as it is, empty before any.

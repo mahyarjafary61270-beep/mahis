@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
 )
 
 // A folder under accounts/ that holds no readable account (a copy made by

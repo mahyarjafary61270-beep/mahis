@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
 )
 
 // fastlyASN is Fastly's network, where Firefox VPN's exits are.

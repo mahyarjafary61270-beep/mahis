@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/accounts"
 )
 
 // All credentials in this file are local fixtures; the control plane

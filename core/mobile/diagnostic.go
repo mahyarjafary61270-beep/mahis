@@ -8,7 +8,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // diagnostic is set ("1") in a build made to find out why the app closes

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
 )
 
 // The recorder adds what the counters gained to the day; a new engine

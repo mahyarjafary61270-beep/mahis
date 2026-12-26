@@ -7,7 +7,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/accounts"
 )
 
 func TestGuardianRejectsRefreshedTokenWithoutSigningIn(t *testing.T) {

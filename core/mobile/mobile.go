@@ -18,13 +18,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/netstate"
-	"github.com/mehyar/phoenix-vpn/core/internal/securefile"
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
-	"github.com/mehyar/phoenix-vpn/core/internal/tun"
-	"github.com/mehyar/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/warp"
 )
 
 var (

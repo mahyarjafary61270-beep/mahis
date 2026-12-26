@@ -10,7 +10,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/egress"
 )
 
 // connected looks for an adapter that is up and has a default gateway.

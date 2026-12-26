@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/netstate"
-	"github.com/mehyar/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/proxy"
 )
 
 // An explicit connect owns its first wake and one retry within connectWindow.

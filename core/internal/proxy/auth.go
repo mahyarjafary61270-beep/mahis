@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/fxa"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 const oauthRefreshLead = 2 * time.Minute

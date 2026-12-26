@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
-	"github.com/mehyar/phoenix-vpn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/update"
 )
 
 // The desktop app's updates (internal/update): the app finds a newer

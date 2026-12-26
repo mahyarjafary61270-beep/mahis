@@ -5,8 +5,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/warp"
 )
 
 // The fingerprints the settings take are the ones the engine has, and one

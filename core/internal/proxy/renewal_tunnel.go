@@ -5,7 +5,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
 )
 
 func (c *Controller) withRenewalTunnel(ctx context.Context) (context.Context, func()) {

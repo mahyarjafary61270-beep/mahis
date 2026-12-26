@@ -1,4 +1,4 @@
-module github.com/mehyar/phoenix-vpn/core
+module github.com/mahyarjafary61270-beep/mahis/core
 
 go 1.27.2
 

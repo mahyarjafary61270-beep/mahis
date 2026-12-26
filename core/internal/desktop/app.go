@@ -12,10 +12,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
-	"github.com/mehyar/phoenix-vpn/core/internal/update"
-	"github.com/mehyar/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/update"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/version"
 )
 
 // The app mode (-app) is the core process of the desktop app: the app

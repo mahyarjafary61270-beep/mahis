@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
 )
 
 // The settings line names modes and switches, never an address or a login.

@@ -15,16 +15,16 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
-	"github.com/mehyar/phoenix-vpn/core/internal/controlplane"
-	"github.com/mehyar/phoenix-vpn/core/internal/guardian"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
-	"github.com/mehyar/phoenix-vpn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/update"
 )
 
 const (
-	relayManifestURL    = "https://raw.githubusercontent.com/mehyar/phoenix-vpn/updates.json"
-	relayManifestMirror = "https://cdn.jsdelivr.net/gh/mehyar/phoenix-vpn@main/phoenix-vpn-client/updates.json"
+	relayManifestURL    = "https://raw.githubusercontent.com/mahyarjafary61270-beep/mahis/updates.json"
+	relayManifestMirror = "https://cdn.jsdelivr.net/gh/mahyarjafary61270-beep/mahis@main/phoenix-vpn-client/updates.json"
 	autoRelayBudget     = 20 * time.Second
 	relayProbeTimeout   = 4 * time.Second
 	maxRelayManifest    = 512 * 1024

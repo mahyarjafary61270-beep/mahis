@@ -21,7 +21,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/config"
 )
 
 const edgeFixtureHost = "relay.workers.dev"

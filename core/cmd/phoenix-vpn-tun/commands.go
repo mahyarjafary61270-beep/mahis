@@ -7,7 +7,7 @@ import (
 	"flag"
 	"os"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/tunservice"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunservice"
 )
 
 // run runs a command. The init system (the service manager, systemd,

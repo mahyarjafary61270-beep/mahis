@@ -4,8 +4,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // ownPrograms are this app's own executables, which never skip the VPN by

@@ -14,8 +14,8 @@ import (
 
 	utls "github.com/refraction-networking/utls"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
-	"github.com/mehyar/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/logx"
 )
 
 // A way may list several server names for the engine's TLS handshakes

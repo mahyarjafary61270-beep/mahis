@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
-	"github.com/mehyar/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/tunapi"
 )
 
 // The running programs include this test, once each by name, in order of

@@ -5,7 +5,7 @@ package desktop
 import (
 	"errors"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/service"
 )
 
 func RunTray(service.DataPaths, bool) error {

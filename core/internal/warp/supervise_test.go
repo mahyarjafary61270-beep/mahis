@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mehyar/phoenix-vpn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/mahis/core/internal/evasion"
 )
 
 // fakeEngine makes this test binary stand in for the engine: run with it
