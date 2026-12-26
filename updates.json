@@ -1,0 +1,16 @@
+{
+  "platforms": {
+    "windows": {
+      "version": "1.0.0",
+      "release_url": "https://github.com/mahyarjafary61270-beep/mahis/releases/tag/v1.0.0",
+      "base_url": "https://github.com/mahyarjafary61270-beep/mahis/releases/download/v1.0.0/",
+      "checksums_file": "SHA256SUMS.txt",
+      "signature_file": "SHA256SUMS.txt.sig",
+      "downloads": {
+        "archive-x64": {
+          "file": "Phoenix-VPN-Windows-x64.zip"
+        }
+      }
+    }
+  }
+}
