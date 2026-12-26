@@ -41,8 +41,11 @@ class AppSettings extends ChangeNotifier {
   /// and it takes the room the location and quota cards want.
   bool showAppModeSwitch = false;
 
-  /// How a new account signs in (the accounts page's row).
-  SignInMethod signInMethod = SignInMethod.api;
+  /// How a new account signs in (the accounts page's row). The browser is
+  /// the default: Mozilla's security check regularly refuses the plain API
+  /// sign-in, and where the app has no browser view (Linux) the form is
+  /// used anyway.
+  SignInMethod signInMethod = SignInMethod.browser;
 
   /// When the user closed the "account running out" notice; it stays away
   /// for a day after.

@@ -37,7 +37,7 @@ Future<void> startAddAccount(
   String email = '',
 }) async {
   if (settings.signInMethod == SignInMethod.browser && browserSignInSupported) {
-    await _openBrowserSignIn(
+    await openBrowserSignIn(
       Navigator.of(context, rootNavigator: true),
       core,
       email,
@@ -47,7 +47,11 @@ Future<void> startAddAccount(
   }
 }
 
-Future<void> _openBrowserSignIn(
+/// Opens the in-app browser sign-in page (WebView2 on Windows, the system
+/// WebView elsewhere): the way past Mozilla's security check, which refuses
+/// the plain API sign-in from the form. Also offered by the sign-in
+/// dialog's Try again when Mozilla blocked that form's sign-in.
+Future<void> openBrowserSignIn(
   NavigatorState navigator,
   CoreController core,
   String email,
@@ -419,7 +423,7 @@ class _BrowserSignInPageState extends State<BrowserSignInPage> {
           // Let the previous page release its WebView and proxy first.
           await page?.completed;
           if (navigator.mounted) {
-            await _openBrowserSignIn(navigator, core, state.email);
+            await openBrowserSignIn(navigator, core, state.email);
           }
         },
       );

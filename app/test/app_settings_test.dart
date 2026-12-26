@@ -41,7 +41,7 @@ void main() {
     expect(s.locale, isNull);
     expect(s.themeMode, ThemeMode.system);
     expect(s.closeAction, CloseAction.ask);
-    expect(s.signInMethod, SignInMethod.api);
+    expect(s.signInMethod, SignInMethod.browser);
     expect(s.firstRun, isTrue);
     // Starting with Windows is on until the user turns it off.
     expect(s.autostart, isTrue);
@@ -132,7 +132,7 @@ void main() {
     expect(s.language, '');
     expect(s.themeMode, ThemeMode.system);
     expect(s.closeAction, CloseAction.ask);
-    expect(s.signInMethod, SignInMethod.api);
+    expect(s.signInMethod, SignInMethod.browser);
   });
 
   test('takes the core executable from --core', () {
