@@ -10,7 +10,6 @@ import '../core/core_api.dart';
 import '../core/core_controller.dart';
 import '../core/models.dart';
 import '../l10n/app_localizations.dart';
-import 'browser_signin.dart';
 import 'format.dart';
 import 'widgets.dart';
 
@@ -219,22 +218,6 @@ class _SignInDialogState extends State<_SignInDialog> {
     if (browserRetry != null) {
       Navigator.of(context).pop();
       browserRetry();
-      return;
-    }
-    // Mozilla refused the form's sign-in (its security check blocks the
-    // plain API path): Try again opens the app's browser sign-in, the way
-    // past that check, instead of repeating the refused request.
-    final s = _state ?? _checking;
-    final blocked =
-        s?.step == SignInStep.failed &&
-        (s?.errorCode == SignInError.blocked ||
-            s?.errorCode == SignInError.tokenBlocked);
-    if (blocked && browserSignInSupported) {
-      final email =
-          (s?.email.isNotEmpty ?? false) ? s!.email : widget.email;
-      final navigator = Navigator.of(context, rootNavigator: true);
-      Navigator.of(context).pop();
-      openBrowserSignIn(navigator, widget.core, email);
       return;
     }
     setState(() {
